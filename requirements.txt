@@ -1,0 +1,2 @@
+# MediaPipe also installs OpenCV (opencv-contrib-python) and NumPy.
+mediapipe
