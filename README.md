@@ -41,6 +41,28 @@ Tested on Windows 11 with Python 3.15.
 | `hand_landmarker.task` | MediaPipe's hand model |
 | `requirements.txt` | The Python packages the program needs |
 
+## Setup and running
+
+1. Open a terminal in this folder. Create a virtual environment and install the packages:
+   ```
+   py -m venv .venv
+   .venv\Scripts\python -m pip install -r requirements.txt
+   ```
+2. Start the program:
+   ```
+   .venv\Scripts\python air_canvas.py
+   ```
+
+On a Mac, use `python3 -m venv .venv`, then `.venv/bin/python -m pip install -r requirements.txt`
+and `.venv/bin/python air_canvas.py`.
+
+### In VS Code
+
+1. Open this folder (**File > Open Folder...**), not just the file, and click
+   **Yes, I trust the authors** if VS Code asks.
+2. Install the **Python** extension from Microsoft if VS Code asks for it.
+3. Run step 1 above in the VS Code terminal (**Terminal > New Terminal**).
+4. Open `air_canvas.py` and click the **Run** button (the triangle at the top right).
 
 ## How to use it
 
